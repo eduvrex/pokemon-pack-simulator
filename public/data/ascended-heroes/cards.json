@@ -1,0 +1,6764 @@
+{
+  "generatedAt": "2026-04-08T06:16:05Z",
+  "source": "pkmncards",
+  "set": {
+    "id": "ascended-heroes",
+    "name": "Ascended Heroes",
+    "code": "ASC",
+    "mainSetSize": 217,
+    "totalSetSize": 295
+  },
+  "cards": [
+    {
+      "id": "asc-001",
+      "name": "Erika\u2019s Oddish",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "001",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 60,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Yoriyuki Ikegami",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_001_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/erikas-oddish-ascended-heroes-asc-001/"
+    },
+    {
+      "id": "asc-002",
+      "name": "Erika\u2019s Gloom",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "002",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 90,
+      "stage": "Stage 1",
+      "evolvesFrom": "Erika\u2019s Oddish and into Erika\u2019s Vileplume ex",
+      "illustrator": "MARINA Chikazawa",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_002_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/erikas-gloom-ascended-heroes-asc-002/"
+    },
+    {
+      "id": "asc-003",
+      "name": "Erika\u2019s Vileplume ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "003",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 310,
+      "stage": "Stage 2",
+      "evolvesFrom": "Erika\u2019s Gloom",
+      "illustrator": "5ban Graphics",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_003_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/erikas-vileplume-ex-ascended-heroes-asc-003/"
+    },
+    {
+      "id": "asc-004",
+      "name": "Erika\u2019s Bellsprout",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "004",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 60,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "sui",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_004_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/erikas-bellsprout-ascended-heroes-asc-004/"
+    },
+    {
+      "id": "asc-005",
+      "name": "Erika\u2019s Weepinbell",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "005",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 90,
+      "stage": "Stage 1",
+      "evolvesFrom": "Erika\u2019s Bellsprout and into Erika\u2019s Victreebel",
+      "illustrator": "LINNE",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_005_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/erikas-weepinbell-ascended-heroes-asc-005/"
+    },
+    {
+      "id": "asc-006",
+      "name": "Erika\u2019s Victreebel",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "006",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 150,
+      "stage": "Stage 2",
+      "evolvesFrom": "Erika\u2019s Weepinbell",
+      "illustrator": "takashi shiraishi",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_006_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/erikas-victreebel-ascended-heroes-asc-006/"
+    },
+    {
+      "id": "asc-007",
+      "name": "Erika\u2019s Tangela",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "007",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 80,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "GIDORA",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_007_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/erikas-tangela-ascended-heroes-asc-007/"
+    },
+    {
+      "id": "asc-008",
+      "name": "Chikorita",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "008",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Kariya",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_008_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/chikorita-ascended-heroes-asc-008/"
+    },
+    {
+      "id": "asc-009",
+      "name": "Bayleef",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "009",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 100,
+      "stage": "Stage 1",
+      "evolvesFrom": "Chikorita and into Meganium",
+      "illustrator": "Tomomi Ozaki",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_009_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/bayleef-ascended-heroes-asc-009/"
+    },
+    {
+      "id": "asc-010",
+      "name": "Mega Meganium ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "010",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 360,
+      "stage": "Stage 2",
+      "evolvesFrom": "Bayleef",
+      "illustrator": "5ban Graphics",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_010_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-meganium-ex-ascended-heroes-asc-010/"
+    },
+    {
+      "id": "asc-011",
+      "name": "Wurmple",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "011",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 60,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "USGMEN",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_011_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/wurmple-ascended-heroes-asc-011/"
+    },
+    {
+      "id": "asc-012",
+      "name": "Silcoon",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "012",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 90,
+      "stage": "Stage 1",
+      "evolvesFrom": "Wurmple and into Beautifly Ability",
+      "illustrator": "Eri Yamaki",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_012_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/silcoon-ascended-heroes-asc-012/"
+    },
+    {
+      "id": "asc-013",
+      "name": "Beautifly",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "013",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 130,
+      "stage": "Stage 2",
+      "evolvesFrom": "Silcoon",
+      "illustrator": "Narumi Sato",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_013_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/beautifly-ascended-heroes-asc-013/"
+    },
+    {
+      "id": "asc-014",
+      "name": "Cascoon",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "014",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 90,
+      "stage": "Stage 1",
+      "evolvesFrom": "Wurmple and into Dustox or Dustox ex",
+      "illustrator": "Dsuke",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_014_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/cascoon-ascended-heroes-asc-014/"
+    },
+    {
+      "id": "asc-015",
+      "name": "Dustox",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "015",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 140,
+      "stage": "Stage 2",
+      "evolvesFrom": "Cascoon Ability",
+      "illustrator": "kamonabe",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_015_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/dustox-ascended-heroes-asc-015/"
+    },
+    {
+      "id": "asc-016",
+      "name": "Budew",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "016",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 30,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Yoriyuki Ikegami",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_016_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/budew-ascended-heroes-asc-016/"
+    },
+    {
+      "id": "asc-017",
+      "name": "Grubbin",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "017",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Jerky",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_017_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/grubbin-ascended-heroes-asc-017/"
+    },
+    {
+      "id": "asc-018",
+      "name": "Team Rocket\u2019s Tarountula",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "018",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 50,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Saboteri",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_018_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-tarountula-ascended-heroes-asc-018/"
+    },
+    {
+      "id": "asc-019",
+      "name": "Team Rocket\u2019s Spidops",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "019",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 130,
+      "stage": "Stage 1",
+      "evolvesFrom": "Team Rocket\u2019s Tarountula",
+      "illustrator": "Taiga Kasai",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_019_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-spidops-ascended-heroes-asc-019/"
+    },
+    {
+      "id": "asc-020",
+      "name": "Charmander",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "020",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 80,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Orca",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_020_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/charmander-ascended-heroes-asc-020/"
+    },
+    {
+      "id": "asc-021",
+      "name": "Charmeleon",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "021",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 100,
+      "stage": "Stage 1",
+      "evolvesFrom": "Charmander and into Charizard",
+      "illustrator": "Julie Hang",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_021_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/charmeleon-ascended-heroes-asc-021/"
+    },
+    {
+      "id": "asc-022",
+      "name": "Mega Charizard Y ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "022",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 360,
+      "stage": "Stage 2",
+      "evolvesFrom": "Charmeleon",
+      "illustrator": "aky CG Works",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_022_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-charizard-y-ex-ascended-heroes-asc-022/"
+    },
+    {
+      "id": "asc-023",
+      "name": "Ethan\u2019s Slugma",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "023",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 80,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Sanosuke Sakuma",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_023_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ethans-slugma-ascended-heroes-asc-023/"
+    },
+    {
+      "id": "asc-024",
+      "name": "Ethan\u2019s Magcargo",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "024",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 130,
+      "stage": "Stage 1",
+      "evolvesFrom": "Ethan\u2019s Slugma",
+      "illustrator": "kodama",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_024_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ethans-magcargo-ascended-heroes-asc-024/"
+    },
+    {
+      "id": "asc-025",
+      "name": "Entei",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "025",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 140,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Kazumasa Yasukuni",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_025_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/entei-ascended-heroes-asc-025/"
+    },
+    {
+      "id": "asc-026",
+      "name": "Ethan\u2019s Ho-Oh ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "026",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 230,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "aky CG Works",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_026_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ethans-ho-oh-ex-ascended-heroes-asc-026/"
+    },
+    {
+      "id": "asc-027",
+      "name": "Numel",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "027",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 80,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Ounishi",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_027_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/numel-ascended-heroes-asc-027/"
+    },
+    {
+      "id": "asc-028",
+      "name": "Camerupt",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "028",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 140,
+      "stage": "Stage 1",
+      "evolvesFrom": "Numel",
+      "illustrator": "Minahamu",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_028_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/camerupt-ascended-heroes-asc-028/"
+    },
+    {
+      "id": "asc-029",
+      "name": "Tepig",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "029",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 80,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Uninori",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_029_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/tepig-ascended-heroes-asc-029/"
+    },
+    {
+      "id": "asc-030",
+      "name": "Pignite",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "030",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 110,
+      "stage": "Stage 1",
+      "evolvesFrom": "Tepig and into Emboar or Mega Emboar ex",
+      "illustrator": "Aliya Chen",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_030_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/pignite-ascended-heroes-asc-030/"
+    },
+    {
+      "id": "asc-031",
+      "name": "Mega Emboar ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "031",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 380,
+      "stage": "Stage 2",
+      "evolvesFrom": "Pignite",
+      "illustrator": "5ban Graphics",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_031_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-emboar-ex-ascended-heroes-asc-031/"
+    },
+    {
+      "id": "asc-032",
+      "name": "N\u2019s Darumaka",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "032",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 80,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Gemi",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_032_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ns-darumaka-ascended-heroes-asc-032/"
+    },
+    {
+      "id": "asc-033",
+      "name": "N\u2019s Darmanitan",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "033",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 140,
+      "stage": "Stage 1",
+      "evolvesFrom": "N\u2019s Darumaka",
+      "illustrator": "nagimiso",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_033_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ns-darmanitan-ascended-heroes-asc-033/"
+    },
+    {
+      "id": "asc-034",
+      "name": "Salandit",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "034",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Felicia Chen",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_034_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/salandit-ascended-heroes-asc-034/"
+    },
+    {
+      "id": "asc-035",
+      "name": "Salazzle",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "035",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 120,
+      "stage": "Stage 1",
+      "evolvesFrom": "Salandit",
+      "illustrator": "Taiga Kasai",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_035_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/salazzle-ascended-heroes-asc-035/"
+    },
+    {
+      "id": "asc-036",
+      "name": "Scorbunny",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "036",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Cona Nitanda",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_036_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/scorbunny-ascended-heroes-asc-036/"
+    },
+    {
+      "id": "asc-037",
+      "name": "Raboot",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "037",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 90,
+      "stage": "Stage 1",
+      "evolvesFrom": "Scorbunny and into Cinderace or Cinderace ex",
+      "illustrator": "aspara",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_037_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/raboot-ascended-heroes-asc-037/"
+    },
+    {
+      "id": "asc-038",
+      "name": "Cinderace ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "038",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 320,
+      "stage": "Stage 2",
+      "evolvesFrom": "Raboot",
+      "illustrator": "5ban Graphics",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_038_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/cinderace-ex-ascended-heroes-asc-038/"
+    },
+    {
+      "id": "asc-039",
+      "name": "Psyduck",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "039",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Jiro Sasumo",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_039_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/psyduck-ascended-heroes-asc-039/"
+    },
+    {
+      "id": "asc-040",
+      "name": "Golduck",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "040",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 120,
+      "stage": "Stage 1",
+      "evolvesFrom": "Psyduck and into Golduck BREAK Ability",
+      "illustrator": "Jiro Sasumo",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_040_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/golduck-ascended-heroes-asc-040/"
+    },
+    {
+      "id": "asc-041",
+      "name": "Totodile",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "041",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 80,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "REND",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_041_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/totodile-ascended-heroes-asc-041/"
+    },
+    {
+      "id": "asc-042",
+      "name": "Croconaw",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "042",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 100,
+      "stage": "Stage 1",
+      "evolvesFrom": "Totodile and into Feraligatr",
+      "illustrator": "Felicia Chen",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_042_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/croconaw-ascended-heroes-asc-042/"
+    },
+    {
+      "id": "asc-043",
+      "name": "Mega Feraligatr ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "043",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 370,
+      "stage": "Stage 2",
+      "evolvesFrom": "Croconaw",
+      "illustrator": "5ban Graphics",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_043_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-feraligatr-ex-ascended-heroes-asc-043/"
+    },
+    {
+      "id": "asc-044",
+      "name": "Sneasel",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "044",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Krgc",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_044_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/sneasel-ascended-heroes-asc-044/"
+    },
+    {
+      "id": "asc-045",
+      "name": "Weavile",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "045",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 100,
+      "stage": "Stage 1",
+      "evolvesFrom": "Sneasel",
+      "illustrator": "aspara",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_045_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/weavile-ascended-heroes-asc-045/"
+    },
+    {
+      "id": "asc-046",
+      "name": "Snorunt",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "046",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Wintr Wandr",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_046_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/snorunt-ascended-heroes-asc-046/"
+    },
+    {
+      "id": "asc-047",
+      "name": "Mega Froslass ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "047",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 310,
+      "stage": "Stage 1",
+      "evolvesFrom": "Snorunt",
+      "illustrator": "5ban Graphics",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_047_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-froslass-ex-ascended-heroes-asc-047/"
+    },
+    {
+      "id": "asc-048",
+      "name": "Regice ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "048",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 230,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "akagi",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_048_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/regice-ex-ascended-heroes-asc-048/"
+    },
+    {
+      "id": "asc-049",
+      "name": "N\u2019s Vanillite",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "049",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 60,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "yuu",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_049_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ns-vanillite-ascended-heroes-asc-049/"
+    },
+    {
+      "id": "asc-050",
+      "name": "N\u2019s Vanillish",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "050",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 100,
+      "stage": "Stage 1",
+      "evolvesFrom": "N\u2019s Vanillite and into N\u2019s Vanilluxe",
+      "illustrator": "kirisAki",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_050_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ns-vanillish-ascended-heroes-asc-050/"
+    },
+    {
+      "id": "asc-051",
+      "name": "N\u2019s Vanilluxe",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "051",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 150,
+      "stage": "Stage 2",
+      "evolvesFrom": "N\u2019s Vanillish",
+      "illustrator": "imoniii",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_051_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ns-vanilluxe-ascended-heroes-asc-051/"
+    },
+    {
+      "id": "asc-052",
+      "name": "Snom",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "052",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 50,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Izucch",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_052_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/snom-ascended-heroes-asc-052/"
+    },
+    {
+      "id": "asc-053",
+      "name": "Frosmoth",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "053",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 110,
+      "stage": "Stage 1",
+      "evolvesFrom": "Snom Ability",
+      "illustrator": "cochi8i",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_053_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/frosmoth-ascended-heroes-asc-053/"
+    },
+    {
+      "id": "asc-054",
+      "name": "Glastrier",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "054",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 130,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "mashu",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_054_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/glastrier-ascended-heroes-asc-054/"
+    },
+    {
+      "id": "asc-055",
+      "name": "Pikachu",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "055",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "kamonabe",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_055_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/pikachu-ascended-heroes-asc-055/"
+    },
+    {
+      "id": "asc-056",
+      "name": "Raichu",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "056",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 130,
+      "stage": "Stage 1",
+      "evolvesFrom": "Pikachu and into Raichu BREAK",
+      "illustrator": "Iori Suzuki",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_056_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/raichu-ascended-heroes-asc-056/"
+    },
+    {
+      "id": "asc-057",
+      "name": "Pikachu ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "057",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 200,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "aky CG Works",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_057_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/pikachu-ex-ascended-heroes-asc-057/"
+    },
+    {
+      "id": "asc-058",
+      "name": "Voltorb ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "058",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 170,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "5ban Graphics",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_058_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/voltorb-ex-ascended-heroes-asc-058/"
+    },
+    {
+      "id": "asc-059",
+      "name": "Tynamo",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "059",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 40,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Jerky",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_059_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/tynamo-ascended-heroes-asc-059/"
+    },
+    {
+      "id": "asc-060",
+      "name": "Eelektrik",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "060",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 90,
+      "stage": "Stage 1",
+      "evolvesFrom": "Tynamo and into Eelektross or Mega Eelektross ex Ability",
+      "illustrator": "Jerky",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_060_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/eelektrik-ascended-heroes-asc-060/"
+    },
+    {
+      "id": "asc-061",
+      "name": "Mega Eelektross ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "061",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 350,
+      "stage": "Stage 2",
+      "evolvesFrom": "Eelektrik",
+      "illustrator": "takuyoa",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_061_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-eelektross-ex-ascended-heroes-asc-061/"
+    },
+    {
+      "id": "asc-062",
+      "name": "Stunfisk",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "062",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 110,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Tetsu Kayama",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_062_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/stunfisk-ascended-heroes-asc-062/"
+    },
+    {
+      "id": "asc-063",
+      "name": "Helioptile",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "063",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Tika Matsuno",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_063_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/helioptile-ascended-heroes-asc-063/"
+    },
+    {
+      "id": "asc-064",
+      "name": "Heliolisk",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "064",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 120,
+      "stage": "Stage 1",
+      "evolvesFrom": "Helioptile Ability",
+      "illustrator": "svlt",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_064_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/heliolisk-ascended-heroes-asc-064/"
+    },
+    {
+      "id": "asc-065",
+      "name": "Charjabug",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "065",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 100,
+      "stage": "Stage 1",
+      "evolvesFrom": "Grubbin and into Vikavolt or Vikavolt- GX",
+      "illustrator": "Misa Tsutsui",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_065_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/charjabug-ascended-heroes-asc-065/"
+    },
+    {
+      "id": "asc-066",
+      "name": "Vikavolt",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "066",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 160,
+      "stage": "Stage 2",
+      "evolvesFrom": "Charjabug",
+      "illustrator": "Shiburingaru",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_066_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/vikavolt-ascended-heroes-asc-066/"
+    },
+    {
+      "id": "asc-067",
+      "name": "Tapu Koko",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "067",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 120,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Anesaki Dynamic",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_067_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/tapu-koko-ascended-heroes-asc-067/"
+    },
+    {
+      "id": "asc-068",
+      "name": "Hop\u2019s Pincurchin ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "068",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 200,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "5ban Graphics",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_068_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/hops-pincurchin-ex-ascended-heroes-asc-068/"
+    },
+    {
+      "id": "asc-069",
+      "name": "Iono\u2019s Tadbulb",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "069",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 60,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "kurumitsu",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_069_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ionos-tadbulb-ascended-heroes-asc-069/"
+    },
+    {
+      "id": "asc-070",
+      "name": "Iono\u2019s Bellibolt ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "070",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 280,
+      "stage": "Stage 1",
+      "evolvesFrom": "Iono\u2019s Tadbulb",
+      "illustrator": "5ban Graphics",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_070_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ionos-bellibolt-ex-ascended-heroes-asc-070/"
+    },
+    {
+      "id": "asc-071",
+      "name": "Iono\u2019s Wattrel",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "071",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 60,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Akira Komayama",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_071_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ionos-wattrel-ascended-heroes-asc-071/"
+    },
+    {
+      "id": "asc-072",
+      "name": "Iono\u2019s Kilowattrel",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "072",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 120,
+      "stage": "Stage 1",
+      "evolvesFrom": "Iono\u2019s Wattrel",
+      "illustrator": "chibi",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_072_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ionos-kilowattrel-ascended-heroes-asc-072/"
+    },
+    {
+      "id": "asc-073",
+      "name": "Miraidon ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "073",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 220,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "5ban Graphics",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_073_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/miraidon-ex-ascended-heroes-asc-073/"
+    },
+    {
+      "id": "asc-074",
+      "name": "Clefairy",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "074",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 60,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "satoma",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_074_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/clefairy-ascended-heroes-asc-074/"
+    },
+    {
+      "id": "asc-075",
+      "name": "Clefable",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "075",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 120,
+      "stage": "Stage 1",
+      "evolvesFrom": "Clefairy",
+      "illustrator": "satoma",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_075_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/clefable-ascended-heroes-asc-075/"
+    },
+    {
+      "id": "asc-076",
+      "name": "Lillie\u2019s Clefairy ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "076",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 190,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "5ban Graphics",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_076_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/lillies-clefairy-ex-ascended-heroes-asc-076/"
+    },
+    {
+      "id": "asc-077",
+      "name": "Team Rocket\u2019s Exeggcute",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "077",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 60,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Gapao",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_077_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-exeggcute-ascended-heroes-asc-077/"
+    },
+    {
+      "id": "asc-078",
+      "name": "Team Rocket\u2019s Exeggutor",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "078",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 140,
+      "stage": "Stage 1",
+      "evolvesFrom": "Team Rocket\u2019s Exeggcute",
+      "illustrator": "Ryuta Fuse",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_078_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-exeggutor-ascended-heroes-asc-078/"
+    },
+    {
+      "id": "asc-079",
+      "name": "Team Rocket\u2019s Mewtwo ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "079",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 280,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "aky CG Works",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_079_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-mewtwo-ex-ascended-heroes-asc-079/"
+    },
+    {
+      "id": "asc-080",
+      "name": "Togepi",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "080",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 50,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Yoko Hishida",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_080_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/togepi-ascended-heroes-asc-080/"
+    },
+    {
+      "id": "asc-081",
+      "name": "Togetic",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "081",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 90,
+      "stage": "Stage 1",
+      "evolvesFrom": "Togepi and into Togekiss",
+      "illustrator": "Teeziro",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_081_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/togetic-ascended-heroes-asc-081/"
+    },
+    {
+      "id": "asc-082",
+      "name": "Togekiss",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "082",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 140,
+      "stage": "Stage 2",
+      "evolvesFrom": "Togetic Ability",
+      "illustrator": "Narano",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_082_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/togekiss-ascended-heroes-asc-082/"
+    },
+    {
+      "id": "asc-083",
+      "name": "Marill",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "083",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Yoshimoto Yoshimon",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_083_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/marill-ascended-heroes-asc-083/"
+    },
+    {
+      "id": "asc-084",
+      "name": "Azumarill ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "084",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 270,
+      "stage": "Stage 1",
+      "evolvesFrom": "Marill",
+      "illustrator": "5ban Graphics",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_084_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/azumarill-ex-ascended-heroes-asc-084/"
+    },
+    {
+      "id": "asc-085",
+      "name": "Misdreavus",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "085",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 60,
+      "stage": "Basic",
+      "evolvesFrom": "this Pok",
+      "illustrator": "Kazuhisa Uragami",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_085_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/misdreavus-ascended-heroes-asc-085/"
+    },
+    {
+      "id": "asc-086",
+      "name": "Mismagius",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "086",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 110,
+      "stage": "Stage 1",
+      "evolvesFrom": "Misdreavus",
+      "illustrator": "nisimono",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_086_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mismagius-ascended-heroes-asc-086/"
+    },
+    {
+      "id": "asc-087",
+      "name": "Ralts",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "087",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Terada Tera",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_087_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ralts-ascended-heroes-asc-087/"
+    },
+    {
+      "id": "asc-088",
+      "name": "Kirlia",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "088",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 100,
+      "stage": "Stage 1",
+      "evolvesFrom": "Ralts and into Gardevoir",
+      "illustrator": "satoma",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_088_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/kirlia-ascended-heroes-asc-088/"
+    },
+    {
+      "id": "asc-089",
+      "name": "Mega Gardevoir ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "089",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 360,
+      "stage": "Stage 2",
+      "evolvesFrom": "Kirlia",
+      "illustrator": "takuyoa",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_089_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-gardevoir-ex-ascended-heroes-asc-089/"
+    },
+    {
+      "id": "asc-090",
+      "name": "Shuppet",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "090",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 60,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "miki kudo",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_090_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/shuppet-ascended-heroes-asc-090/"
+    },
+    {
+      "id": "asc-091",
+      "name": "Banette",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "091",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 90,
+      "stage": "Stage 1",
+      "evolvesFrom": "Shuppet",
+      "illustrator": "Anesaki Dynamic",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_091_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/banette-ascended-heroes-asc-091/"
+    },
+    {
+      "id": "asc-092",
+      "name": "Rotom",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "092",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 60,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "mingo",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_092_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/rotom-ascended-heroes-asc-092/"
+    },
+    {
+      "id": "asc-093",
+      "name": "Swirlix",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "093",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 60,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Saya Tsuruta",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_093_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/swirlix-ascended-heroes-asc-093/"
+    },
+    {
+      "id": "asc-094",
+      "name": "Slurpuff",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "094",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 120,
+      "stage": "Stage 1",
+      "evolvesFrom": "Swirlix",
+      "illustrator": "Natsumi Yoshida",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_094_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/slurpuff-ascended-heroes-asc-094/"
+    },
+    {
+      "id": "asc-095",
+      "name": "Hop\u2019s Phantump",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "095",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "tono",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_095_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/hops-phantump-ascended-heroes-asc-095/"
+    },
+    {
+      "id": "asc-096",
+      "name": "Hop\u2019s Trevenant",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "096",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 140,
+      "stage": "Stage 1",
+      "evolvesFrom": "Hop\u2019s Phantump",
+      "illustrator": "matazo",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_096_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/hops-trevenant-ascended-heroes-asc-096/"
+    },
+    {
+      "id": "asc-097",
+      "name": "Team Rocket\u2019s Mimikyu",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "097",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 60,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "DOM",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_097_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-mimikyu-ascended-heroes-asc-097/"
+    },
+    {
+      "id": "asc-098",
+      "name": "Spectrier",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "098",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 120,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Taiga Kasai",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_098_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/spectrier-ascended-heroes-asc-098/"
+    },
+    {
+      "id": "asc-099",
+      "name": "Munkidori",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "099",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic Ability"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 110,
+      "stage": "Basic Ability",
+      "evolvesFrom": null,
+      "illustrator": "kodama",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_099_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/munkidori-ascended-heroes-asc-099/"
+    },
+    {
+      "id": "asc-100",
+      "name": "Team Rocket\u2019s Diglett",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "100",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 60,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Yuriko Akase",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_100_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-diglett-ascended-heroes-asc-100/"
+    },
+    {
+      "id": "asc-101",
+      "name": "Team Rocket\u2019s Dugtrio",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "101",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 100,
+      "stage": "Stage 1",
+      "evolvesFrom": "Team Rocket\u2019s Diglett",
+      "illustrator": "KEIICHIRO ITO",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_101_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-dugtrio-ascended-heroes-asc-101/"
+    },
+    {
+      "id": "asc-102",
+      "name": "Hitmontop",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "102",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 100,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Kouki Saitou",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_102_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/hitmontop-ascended-heroes-asc-102/"
+    },
+    {
+      "id": "asc-103",
+      "name": "Meditite",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "103",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Lee HyunJung",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_103_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/meditite-ascended-heroes-asc-103/"
+    },
+    {
+      "id": "asc-104",
+      "name": "Medicham",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "104",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 120,
+      "stage": "Stage 1",
+      "evolvesFrom": "Meditite",
+      "illustrator": "GIDORA",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_104_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/medicham-ascended-heroes-asc-104/"
+    },
+    {
+      "id": "asc-105",
+      "name": "Lunatone",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "105",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic Ability"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 110,
+      "stage": "Basic Ability",
+      "evolvesFrom": null,
+      "illustrator": "Whisker",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_105_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/lunatone-ascended-heroes-asc-105/"
+    },
+    {
+      "id": "asc-106",
+      "name": "Solrock",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "106",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 110,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Whisker",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_106_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/solrock-ascended-heroes-asc-106/"
+    },
+    {
+      "id": "asc-107",
+      "name": "Regirock ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "107",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 230,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Nisota Niso",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_107_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/regirock-ex-ascended-heroes-asc-107/"
+    },
+    {
+      "id": "asc-108",
+      "name": "Groudon",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "108",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 140,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Kazumasa Yasukuni",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_108_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/groudon-ascended-heroes-asc-108/"
+    },
+    {
+      "id": "asc-109",
+      "name": "Cynthia\u2019s Gible",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "109",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Tomomi Ozaki",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_109_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/cynthias-gible-ascended-heroes-asc-109/"
+    },
+    {
+      "id": "asc-110",
+      "name": "Cynthia\u2019s Gabite",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "110",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 100,
+      "stage": "Stage 1",
+      "evolvesFrom": "Cynthia\u2019s Gible and into Cynthia\u2019s Garchomp ex",
+      "illustrator": "Taira Akitsu",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_110_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/cynthias-gabite-ascended-heroes-asc-110/"
+    },
+    {
+      "id": "asc-111",
+      "name": "Cynthia\u2019s Garchomp ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "111",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 330,
+      "stage": "Stage 2",
+      "evolvesFrom": "Cynthia\u2019s Gabite",
+      "illustrator": "5ban Graphics",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_111_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/cynthias-garchomp-ex-ascended-heroes-asc-111/"
+    },
+    {
+      "id": "asc-112",
+      "name": "Riolu",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "112",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 80,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "hncl",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_112_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/riolu-ascended-heroes-asc-112/"
+    },
+    {
+      "id": "asc-113",
+      "name": "Mega Lucario ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "113",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 340,
+      "stage": "Stage 1",
+      "evolvesFrom": "Riolu",
+      "illustrator": "5ban Graphics",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_113_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-lucario-ex-ascended-heroes-asc-113/"
+    },
+    {
+      "id": "asc-114",
+      "name": "Stunfisk ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "114",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 210,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "5ban Graphics",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_114_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/stunfisk-ex-ascended-heroes-asc-114/"
+    },
+    {
+      "id": "asc-115",
+      "name": "Pancham",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "115",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Minato",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_115_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/pancham-ascended-heroes-asc-115/"
+    },
+    {
+      "id": "asc-116",
+      "name": "Mega Hawlucha ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "116",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 250,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "5ban Graphics",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_116_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-hawlucha-ex-ascended-heroes-asc-116/"
+    },
+    {
+      "id": "asc-117",
+      "name": "Carbink",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "117",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 90,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Eri Kamei",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_117_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/carbink-ascended-heroes-asc-117/"
+    },
+    {
+      "id": "asc-118",
+      "name": "Rolycoly",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "118",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 80,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Kurata So",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_118_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/rolycoly-ascended-heroes-asc-118/"
+    },
+    {
+      "id": "asc-119",
+      "name": "Carkol",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "119",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 110,
+      "stage": "Stage 1",
+      "evolvesFrom": "Rolycoly and into Coalossal",
+      "illustrator": "Apios",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_119_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/carkol-ascended-heroes-asc-119/"
+    },
+    {
+      "id": "asc-120",
+      "name": "Coalossal",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "120",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 180,
+      "stage": "Stage 2",
+      "evolvesFrom": "Carkol",
+      "illustrator": "Nisota Niso",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_120_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/coalossal-ascended-heroes-asc-120/"
+    },
+    {
+      "id": "asc-121",
+      "name": "Koraidon ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "121",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 230,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "aky CG Works",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_121_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/koraidon-ex-ascended-heroes-asc-121/"
+    },
+    {
+      "id": "asc-122",
+      "name": "Okidogi",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "122",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 140,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Mitsuhiro Arita",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_122_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/okidogi-ascended-heroes-asc-122/"
+    },
+    {
+      "id": "asc-123",
+      "name": "Gastly",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "123",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Saboteri",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_123_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/gastly-ascended-heroes-asc-123/"
+    },
+    {
+      "id": "asc-124",
+      "name": "Haunter",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "124",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 100,
+      "stage": "Stage 1",
+      "evolvesFrom": "Gastly and into Gengar",
+      "illustrator": "Rianti Hidayat",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_124_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/haunter-ascended-heroes-asc-124/"
+    },
+    {
+      "id": "asc-125",
+      "name": "Mega Gengar ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "125",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 350,
+      "stage": "Stage 2",
+      "evolvesFrom": "Haunter",
+      "illustrator": "5ban Graphics",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_125_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-gengar-ex-ascended-heroes-asc-125/"
+    },
+    {
+      "id": "asc-126",
+      "name": "Team Rocket\u2019s Murkrow",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "126",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 80,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Mugi Hamada",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_126_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-murkrow-ascended-heroes-asc-126/"
+    },
+    {
+      "id": "asc-127",
+      "name": "Team Rocket\u2019s Honchkrow",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "127",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 130,
+      "stage": "Stage 1",
+      "evolvesFrom": "Team Rocket\u2019s Murkrow",
+      "illustrator": "hncl",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_127_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-honchkrow-ascended-heroes-asc-127/"
+    },
+    {
+      "id": "asc-128",
+      "name": "Poochyena",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "128",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Miki Tanaka",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_128_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/poochyena-ascended-heroes-asc-128/"
+    },
+    {
+      "id": "asc-129",
+      "name": "Mightyena",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "129",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 120,
+      "stage": "Stage 1",
+      "evolvesFrom": "Poochyena",
+      "illustrator": "akagi",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_129_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mightyena-ascended-heroes-asc-129/"
+    },
+    {
+      "id": "asc-130",
+      "name": "Galarian Zigzagoon",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "130",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "osare",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_130_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/galarian-zigzagoon-ascended-heroes-asc-130/"
+    },
+    {
+      "id": "asc-131",
+      "name": "Galarian Linoone",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "131",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 90,
+      "stage": "Stage 1",
+      "evolvesFrom": "Galarian Zigzagoon and into Galarian Obstagoon",
+      "illustrator": "Tomowaka",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_131_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/galarian-linoone-ascended-heroes-asc-131/"
+    },
+    {
+      "id": "asc-132",
+      "name": "Galarian Obstagoon",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "132",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 170,
+      "stage": "Stage 2",
+      "evolvesFrom": "Galarian Linoone",
+      "illustrator": "Dsuke",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_132_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/galarian-obstagoon-ascended-heroes-asc-132/"
+    },
+    {
+      "id": "asc-133",
+      "name": "Cynthia\u2019s Spiritomb",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "133",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "satoma",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_133_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/cynthias-spiritomb-ascended-heroes-asc-133/"
+    },
+    {
+      "id": "asc-134",
+      "name": "Scraggy",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "134",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 80,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Shimaris Yukichi",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_134_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/scraggy-ascended-heroes-asc-134/"
+    },
+    {
+      "id": "asc-135",
+      "name": "Mega Scrafty ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "135",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 330,
+      "stage": "Stage 1",
+      "evolvesFrom": "Scraggy",
+      "illustrator": "5ban Graphics",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_135_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-scrafty-ex-ascended-heroes-asc-135/"
+    },
+    {
+      "id": "asc-136",
+      "name": "N\u2019s Zorua",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "136",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Jiro Sasumo",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_136_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ns-zorua-ascended-heroes-asc-136/"
+    },
+    {
+      "id": "asc-137",
+      "name": "N\u2019s Zoroark ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "137",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 280,
+      "stage": "Stage 1",
+      "evolvesFrom": "N\u2019s Zorua",
+      "illustrator": "takuyoa",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_137_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ns-zoroark-ex-ascended-heroes-asc-137/"
+    },
+    {
+      "id": "asc-138",
+      "name": "Vullaby",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "138",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Nisota Niso",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_138_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/vullaby-ascended-heroes-asc-138/"
+    },
+    {
+      "id": "asc-139",
+      "name": "Mandibuzz ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "139",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 260,
+      "stage": "Stage 1",
+      "evolvesFrom": "Vullaby",
+      "illustrator": "Ultimateinudog",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_139_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mandibuzz-ex-ascended-heroes-asc-139/"
+    },
+    {
+      "id": "asc-140",
+      "name": "Pangoro",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "140",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 140,
+      "stage": "Stage 1",
+      "evolvesFrom": "Pancham",
+      "illustrator": "takashi shiraishi",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_140_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/pangoro-ascended-heroes-asc-140/"
+    },
+    {
+      "id": "asc-141",
+      "name": "Hoopa",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "141",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 120,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Anesaki Dynamic",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_141_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/hoopa-ascended-heroes-asc-141/"
+    },
+    {
+      "id": "asc-142",
+      "name": "Fezandipiti ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "142",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 210,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "takuyoa",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_142_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/fezandipiti-ex-ascended-heroes-asc-142/"
+    },
+    {
+      "id": "asc-143",
+      "name": "Pecharunt",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "143",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic Ability"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 80,
+      "stage": "Basic Ability",
+      "evolvesFrom": null,
+      "illustrator": "IKEDA Saki",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_143_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/pecharunt-ascended-heroes-asc-143/"
+    },
+    {
+      "id": "asc-144",
+      "name": "Mawile",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "144",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Metal"
+      ],
+      "hp": 90,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "CHORISO",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_144_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mawile-ascended-heroes-asc-144/"
+    },
+    {
+      "id": "asc-145",
+      "name": "Registeel ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "145",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Metal"
+      ],
+      "hp": 230,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "toriyufu",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_145_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/registeel-ex-ascended-heroes-asc-145/"
+    },
+    {
+      "id": "asc-146",
+      "name": "Pawniard",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "146",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Metal"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Yuya Oka",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_146_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/pawniard-ascended-heroes-asc-146/"
+    },
+    {
+      "id": "asc-147",
+      "name": "Bisharp",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "147",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Metal"
+      ],
+      "hp": 120,
+      "stage": "Stage 1",
+      "evolvesFrom": "Pawniard and into Kingambit",
+      "illustrator": "Scav",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_147_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/bisharp-ascended-heroes-asc-147/"
+    },
+    {
+      "id": "asc-148",
+      "name": "Kingambit",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "148",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "pokemonTypes": [
+        "Metal"
+      ],
+      "hp": 170,
+      "stage": "Stage 2",
+      "evolvesFrom": "Bisharp Ability",
+      "illustrator": "Teeziro",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_148_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/kingambit-ascended-heroes-asc-148/"
+    },
+    {
+      "id": "asc-149",
+      "name": "Togedemaru ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "149",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Metal"
+      ],
+      "hp": 190,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "5ban Graphics",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_149_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/togedemaru-ex-ascended-heroes-asc-149/"
+    },
+    {
+      "id": "asc-150",
+      "name": "Dratini",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "150",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Dragon"
+      ],
+      "hp": 80,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "HYOGONOSUKE",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_150_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/dratini-ascended-heroes-asc-150/"
+    },
+    {
+      "id": "asc-151",
+      "name": "Dragonair",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "151",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Dragon"
+      ],
+      "hp": 100,
+      "stage": "Stage 1",
+      "evolvesFrom": "Dratini and into Dragonite",
+      "illustrator": "Gemi",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_151_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/dragonair-ascended-heroes-asc-151/"
+    },
+    {
+      "id": "asc-152",
+      "name": "Mega Dragonite ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "152",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Dragon"
+      ],
+      "hp": 370,
+      "stage": "Stage 2",
+      "evolvesFrom": "Dragonair",
+      "illustrator": "aky CG Works",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_152_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-dragonite-ex-ascended-heroes-asc-152/"
+    },
+    {
+      "id": "asc-153",
+      "name": "Rayquaza",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "153",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Dragon"
+      ],
+      "hp": 120,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "nagimiso",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_153_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/rayquaza-ascended-heroes-asc-153/"
+    },
+    {
+      "id": "asc-154",
+      "name": "N\u2019s Reshiram",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "154",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Dragon"
+      ],
+      "hp": 130,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "rika",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_154_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ns-reshiram-ascended-heroes-asc-154/"
+    },
+    {
+      "id": "asc-155",
+      "name": "N\u2019s Zekrom",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "155",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Dragon"
+      ],
+      "hp": 130,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "AKIRA EGAWA",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_155_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ns-zekrom-ascended-heroes-asc-155/"
+    },
+    {
+      "id": "asc-156",
+      "name": "Noibat",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "156",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Dragon"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Eri Kamei",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_156_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/noibat-ascended-heroes-asc-156/"
+    },
+    {
+      "id": "asc-157",
+      "name": "Noivern",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "157",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Dragon"
+      ],
+      "hp": 120,
+      "stage": "Stage 1",
+      "evolvesFrom": "Noibat",
+      "illustrator": "Natsumi Miyanose",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_157_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/noivern-ascended-heroes-asc-157/"
+    },
+    {
+      "id": "asc-158",
+      "name": "Dreepy",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "158",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Dragon"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Scav",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_158_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/dreepy-ascended-heroes-asc-158/"
+    },
+    {
+      "id": "asc-159",
+      "name": "Drakloak",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "159",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Dragon"
+      ],
+      "hp": 90,
+      "stage": "Stage 1",
+      "evolvesFrom": "Dreepy and into Dragapult or Dragapult ex Ability",
+      "illustrator": "cochi8i",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_159_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/drakloak-ascended-heroes-asc-159/"
+    },
+    {
+      "id": "asc-160",
+      "name": "Dragapult ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "160",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Dragon"
+      ],
+      "hp": 320,
+      "stage": "Stage 2",
+      "evolvesFrom": "Drakloak",
+      "illustrator": "5ban Graphics",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_160_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/dragapult-ex-ascended-heroes-asc-160/"
+    },
+    {
+      "id": "asc-161",
+      "name": "Team Rocket\u2019s Meowth",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "161",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Megumi Mizutani",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_161_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-meowth-ascended-heroes-asc-161/"
+    },
+    {
+      "id": "asc-162",
+      "name": "Team Rocket\u2019s Kangaskhan ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "162",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 230,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "5ban Graphics",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_162_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-kangaskhan-ex-ascended-heroes-asc-162/"
+    },
+    {
+      "id": "asc-163",
+      "name": "Larry\u2019s Dunsparce",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "163",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "0313",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_163_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/larrys-dunsparce-ascended-heroes-asc-163/"
+    },
+    {
+      "id": "asc-164",
+      "name": "Larry\u2019s Dudunsparce ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "164",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 270,
+      "stage": "Stage 1",
+      "evolvesFrom": "Larry\u2019s Dunsparce",
+      "illustrator": "5ban Graphics",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_164_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/larrys-dudunsparce-ex-ascended-heroes-asc-164/"
+    },
+    {
+      "id": "asc-165",
+      "name": "Skitty",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "165",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 60,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Yoko Hishida",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_165_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/skitty-ascended-heroes-asc-165/"
+    },
+    {
+      "id": "asc-166",
+      "name": "Delcatty",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "166",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 100,
+      "stage": "Stage 1",
+      "evolvesFrom": "Skitty",
+      "illustrator": "buchi",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_166_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/delcatty-ascended-heroes-asc-166/"
+    },
+    {
+      "id": "asc-167",
+      "name": "Zangoose ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "167",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 200,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "5ban Graphics",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_167_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/zangoose-ex-ascended-heroes-asc-167/"
+    },
+    {
+      "id": "asc-168",
+      "name": "Larry\u2019s Starly",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "168",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 60,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Natsumi Miyanose",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_168_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/larrys-starly-ascended-heroes-asc-168/"
+    },
+    {
+      "id": "asc-169",
+      "name": "Larry\u2019s Staravia",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "169",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 90,
+      "stage": "Stage 1",
+      "evolvesFrom": "Larry\u2019s Starly and into Larry\u2019s Staraptor",
+      "illustrator": "Fujimoto Gold",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_169_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/larrys-staravia-ascended-heroes-asc-169/"
+    },
+    {
+      "id": "asc-170",
+      "name": "Larry\u2019s Staraptor",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "170",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 150,
+      "stage": "Stage 2",
+      "evolvesFrom": "Larry\u2019s Staravia",
+      "illustrator": "Po-Suzuki",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_170_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/larrys-staraptor-ascended-heroes-asc-170/"
+    },
+    {
+      "id": "asc-171",
+      "name": "Fan Rotom",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "171",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic Ability"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 70,
+      "stage": "Basic Ability",
+      "evolvesFrom": null,
+      "illustrator": "Toshinao Aoki",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_171_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/fan-rotom-ascended-heroes-asc-171/"
+    },
+    {
+      "id": "asc-172",
+      "name": "Mega Audino ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "172",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 270,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "5ban Graphics",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_172_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-audino-ex-ascended-heroes-asc-172/"
+    },
+    {
+      "id": "asc-173",
+      "name": "Larry\u2019s Rufflet",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "173",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "cochi8i",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_173_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/larrys-rufflet-ascended-heroes-asc-173/"
+    },
+    {
+      "id": "asc-174",
+      "name": "Larry\u2019s Braviary",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "174",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 130,
+      "stage": "Stage 1",
+      "evolvesFrom": "Larry\u2019s Rufflet",
+      "illustrator": "Ryuta Fuse",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_174_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/larrys-braviary-ascended-heroes-asc-174/"
+    },
+    {
+      "id": "asc-175",
+      "name": "Larry\u2019s Komala",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "175",
+      "rarity": "Common",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 90,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "ryoma uratsuka",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_175_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/larrys-komala-ascended-heroes-asc-175/"
+    },
+    {
+      "id": "asc-176",
+      "name": "Drampa",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "176",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 130,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Scav",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_176_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/drampa-ascended-heroes-asc-176/"
+    },
+    {
+      "id": "asc-177",
+      "name": "Hop\u2019s Cramorant",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "177",
+      "rarity": "Uncommon",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 110,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Saboteri",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_177_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/hops-cramorant-ascended-heroes-asc-177/"
+    },
+    {
+      "id": "asc-178",
+      "name": "Terapagos",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "178",
+      "rarity": "Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 120,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "GIDORA",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_178_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/terapagos-ascended-heroes-asc-178/"
+    },
+    {
+      "id": "asc-179",
+      "name": "Terapagos ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "179",
+      "rarity": "Double Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 230,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "5ban Graphics",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_179_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/terapagos-ex-ascended-heroes-asc-179/"
+    },
+    {
+      "id": "asc-180",
+      "name": "Acerola\u2019s Mischief",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "180",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Yuu Nishida",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_180_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/acerolas-mischief-ascended-heroes-asc-180/"
+    },
+    {
+      "id": "asc-181",
+      "name": "Air Balloon",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "181",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Pok\u00e9mon Tool"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Studio Bora Inc.",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_181_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/air-balloon-ascended-heroes-asc-181/"
+    },
+    {
+      "id": "asc-182",
+      "name": "Anthea & Concordia",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "182",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Sanosuke Sakuma",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_182_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/anthea-concordia-ascended-heroes-asc-182/"
+    },
+    {
+      "id": "asc-183",
+      "name": "Boss\u2019s Orders",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "183",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "akagi",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_183_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/bosss-orders-ascended-heroes-asc-183/"
+    },
+    {
+      "id": "asc-184",
+      "name": "Buddy-Buddy Poffin",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "184",
+      "rarity": "Common",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "AYUMI ODASHIMA",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_184_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/buddy-buddy-poffin-ascended-heroes-asc-184/"
+    },
+    {
+      "id": "asc-185",
+      "name": "Canari",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "185",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Naoki Saito",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_185_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/canari-ascended-heroes-asc-185/"
+    },
+    {
+      "id": "asc-186",
+      "name": "Counter Gain",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "186",
+      "rarity": "Common",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Pok\u00e9mon Tool"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Toyste Beach",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_186_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/counter-gain-ascended-heroes-asc-186/"
+    },
+    {
+      "id": "asc-187",
+      "name": "Fighting Gong",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "187",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Toyste Beach",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_187_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/fighting-gong-ascended-heroes-asc-187/"
+    },
+    {
+      "id": "asc-188",
+      "name": "Forest of Vitality",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "188",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Stadium"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "AYUMI ODASHIMA",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_188_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/forest-of-vitality-ascended-heroes-asc-188/"
+    },
+    {
+      "id": "asc-189",
+      "name": "Glass Trumpet",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "189",
+      "rarity": "Common",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Toyste Beach",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_189_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/glass-trumpet-ascended-heroes-asc-189/"
+    },
+    {
+      "id": "asc-190",
+      "name": "Iris\u2019s Fighting Spirit",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "190",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "yuu",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_190_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/iriss-fighting-spirit-ascended-heroes-asc-190/"
+    },
+    {
+      "id": "asc-191",
+      "name": "Light Ball",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "191",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Pok\u00e9mon Tool"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Studio Bora Inc.",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_191_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/light-ball-ascended-heroes-asc-191/"
+    },
+    {
+      "id": "asc-192",
+      "name": "Lillie\u2019s Determination",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "192",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Atsushi Furusawa",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_192_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/lillies-determination-ascended-heroes-asc-192/"
+    },
+    {
+      "id": "asc-193",
+      "name": "Mega Signal",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "193",
+      "rarity": "Common",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "inose yukie",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_193_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-signal-ascended-heroes-asc-193/"
+    },
+    {
+      "id": "asc-194",
+      "name": "Mystery Garden",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "194",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Stadium"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "AYUMI ODASHIMA",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_194_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mystery-garden-ascended-heroes-asc-194/"
+    },
+    {
+      "id": "asc-195",
+      "name": "N\u2019s PP Up",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "195",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Toyste Beach",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_195_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ns-pp-up-ascended-heroes-asc-195/"
+    },
+    {
+      "id": "asc-196",
+      "name": "Night Stretcher",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "196",
+      "rarity": "Common",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Toyste Beach",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_196_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/night-stretcher-ascended-heroes-asc-196/"
+    },
+    {
+      "id": "asc-197",
+      "name": "Nighttime Mine",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "197",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Stadium"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Takashi Yamaguchi",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_197_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/nighttime-mine-ascended-heroes-asc-197/"
+    },
+    {
+      "id": "asc-198",
+      "name": "Pok\u00e9 Pad",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "198",
+      "rarity": "Common",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Studio Bora Inc.",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_198_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/poke-pad-ascended-heroes-asc-198/"
+    },
+    {
+      "id": "asc-199",
+      "name": "Premium Power Pro",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "199",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Toyste Beach",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_199_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/premium-power-pro-ascended-heroes-asc-199/"
+    },
+    {
+      "id": "asc-200",
+      "name": "Surfer",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "200",
+      "rarity": "Common",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Hideki Ishikawa",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_200_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/surfer-ascended-heroes-asc-200/"
+    },
+    {
+      "id": "asc-201",
+      "name": "Team Rocket\u2019s Archer",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "201",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Hideki Ishikawa",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_201_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-archer-ascended-heroes-asc-201/"
+    },
+    {
+      "id": "asc-202",
+      "name": "Team Rocket\u2019s Ariana",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "202",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "hncl",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_202_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-ariana-ascended-heroes-asc-202/"
+    },
+    {
+      "id": "asc-203",
+      "name": "Team Rocket\u2019s Factory",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "203",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Stadium"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "imoniii",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_203_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-factory-ascended-heroes-asc-203/"
+    },
+    {
+      "id": "asc-204",
+      "name": "Team Rocket\u2019s Giovanni",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "204",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "DOM",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_204_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-giovanni-ascended-heroes-asc-204/"
+    },
+    {
+      "id": "asc-205",
+      "name": "Team Rocket\u2019s Great Ball",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "205",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Toyste Beach",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_205_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-great-ball-ascended-heroes-asc-205/"
+    },
+    {
+      "id": "asc-206",
+      "name": "Team Rocket\u2019s Hypnotizer",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "206",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Pok\u00e9mon Tool"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Toyste Beach",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_206_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-hypnotizer-ascended-heroes-asc-206/"
+    },
+    {
+      "id": "asc-207",
+      "name": "Team Rocket\u2019s Petrel",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "207",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "GOSSAN",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_207_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-petrel-ascended-heroes-asc-207/"
+    },
+    {
+      "id": "asc-208",
+      "name": "Team Rocket\u2019s Proton",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "208",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Naoki Saito",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_208_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-proton-ascended-heroes-asc-208/"
+    },
+    {
+      "id": "asc-209",
+      "name": "Team Rocket\u2019s Transceiver",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "209",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "inose yukie",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_209_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-transceiver-ascended-heroes-asc-209/"
+    },
+    {
+      "id": "asc-210",
+      "name": "Team Rocket\u2019s Watchtower",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "210",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Stadium"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "AYUMI ODASHIMA",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_210_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-watchtower-ascended-heroes-asc-210/"
+    },
+    {
+      "id": "asc-211",
+      "name": "Thick Scale",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "211",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Pok\u00e9mon Tool"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Toyste Beach",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_211_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/thick-scale-ascended-heroes-asc-211/"
+    },
+    {
+      "id": "asc-212",
+      "name": "Tool Scrapper",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "212",
+      "rarity": "Common",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Studio Bora Inc.",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_212_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/tool-scrapper-ascended-heroes-asc-212/"
+    },
+    {
+      "id": "asc-213",
+      "name": "Ultra Ball",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "213",
+      "rarity": "Common",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Ayaka Yoshida",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_213_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ultra-ball-ascended-heroes-asc-213/"
+    },
+    {
+      "id": "asc-214",
+      "name": "Urbain",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "214",
+      "rarity": "Uncommon",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Teeziro",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_214_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/urbain-ascended-heroes-asc-214/"
+    },
+    {
+      "id": "asc-215",
+      "name": "Waitress",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "215",
+      "rarity": "Common",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Cona Nitanda",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_215_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/waitress-ascended-heroes-asc-215/"
+    },
+    {
+      "id": "asc-216",
+      "name": "Prism Energy",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "216",
+      "rarity": "Uncommon",
+      "supertype": "Energy",
+      "subtypes": [
+        "Special"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": null,
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_216_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/prism-energy-ascended-heroes-asc-216/"
+    },
+    {
+      "id": "asc-217",
+      "name": "Team Rocket\u2019s Energy",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "217",
+      "rarity": "Uncommon",
+      "supertype": "Energy",
+      "subtypes": [
+        "Special"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": null,
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_217_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-energy-ascended-heroes-asc-217/"
+    },
+    {
+      "id": "asc-218",
+      "name": "Erika\u2019s Tangela",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "218",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 80,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "buchi",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_218_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/erikas-tangela-ascended-heroes-asc-218/"
+    },
+    {
+      "id": "asc-219",
+      "name": "Beautifly",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "219",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 130,
+      "stage": "Stage 2",
+      "evolvesFrom": "Silcoon",
+      "illustrator": "Mori Yuu",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_219_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/beautifly-ascended-heroes-asc-219/"
+    },
+    {
+      "id": "asc-220",
+      "name": "Dustox",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "220",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 140,
+      "stage": "Stage 2",
+      "evolvesFrom": "Cascoon Ability",
+      "illustrator": "IKEDA Saki",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_220_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/dustox-ascended-heroes-asc-220/"
+    },
+    {
+      "id": "asc-221",
+      "name": "Budew",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "221",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 30,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Yoko Hishida",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_221_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/budew-ascended-heroes-asc-221/"
+    },
+    {
+      "id": "asc-222",
+      "name": "Ethan\u2019s Magcargo",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "222",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 130,
+      "stage": "Stage 1",
+      "evolvesFrom": "Ethan\u2019s Slugma",
+      "illustrator": "Hideki Ishikawa",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_222_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ethans-magcargo-ascended-heroes-asc-222/"
+    },
+    {
+      "id": "asc-223",
+      "name": "Numel",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "223",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 80,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Yoshimi Miyoshi",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_223_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/numel-ascended-heroes-asc-223/"
+    },
+    {
+      "id": "asc-224",
+      "name": "Salazzle",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "224",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 120,
+      "stage": "Stage 1",
+      "evolvesFrom": "Salandit",
+      "illustrator": "Dsuke",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_224_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/salazzle-ascended-heroes-asc-224/"
+    },
+    {
+      "id": "asc-225",
+      "name": "Scorbunny",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "225",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Yuu Nishida",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_225_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/scorbunny-ascended-heroes-asc-225/"
+    },
+    {
+      "id": "asc-226",
+      "name": "Psyduck",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "226",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "REND",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_226_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/psyduck-ascended-heroes-asc-226/"
+    },
+    {
+      "id": "asc-227",
+      "name": "Snorunt",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "227",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Dsuke",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_227_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/snorunt-ascended-heroes-asc-227/"
+    },
+    {
+      "id": "asc-228",
+      "name": "Weavile",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "228",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 100,
+      "stage": "Stage 1",
+      "evolvesFrom": "Sneasel",
+      "illustrator": "Uninori",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_228_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/weavile-ascended-heroes-asc-228/"
+    },
+    {
+      "id": "asc-229",
+      "name": "Heliolisk",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "229",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 120,
+      "stage": "Stage 1",
+      "evolvesFrom": "Helioptile Ability",
+      "illustrator": "Takeshi Nakamura",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_229_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/heliolisk-ascended-heroes-asc-229/"
+    },
+    {
+      "id": "asc-230",
+      "name": "Vikavolt",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "230",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 160,
+      "stage": "Stage 2",
+      "evolvesFrom": "Charjabug",
+      "illustrator": "Tonji Matsuno",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_230_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/vikavolt-ascended-heroes-asc-230/"
+    },
+    {
+      "id": "asc-231",
+      "name": "Iono\u2019s Wattrel",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "231",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 60,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "mingo",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_231_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ionos-wattrel-ascended-heroes-asc-231/"
+    },
+    {
+      "id": "asc-232",
+      "name": "Marill",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "232",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Rond",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_232_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/marill-ascended-heroes-asc-232/"
+    },
+    {
+      "id": "asc-233",
+      "name": "Misdreavus",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "233",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 60,
+      "stage": "Basic",
+      "evolvesFrom": "this Pok",
+      "illustrator": "mashu",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_233_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/misdreavus-ascended-heroes-asc-233/"
+    },
+    {
+      "id": "asc-234",
+      "name": "Banette",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "234",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 90,
+      "stage": "Stage 1",
+      "evolvesFrom": "Shuppet",
+      "illustrator": "YASHIRO Nanaco",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_234_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/banette-ascended-heroes-asc-234/"
+    },
+    {
+      "id": "asc-235",
+      "name": "Togekiss",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "235",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 140,
+      "stage": "Stage 2",
+      "evolvesFrom": "Togetic Ability",
+      "illustrator": "satoma",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_235_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/togekiss-ascended-heroes-asc-235/"
+    },
+    {
+      "id": "asc-236",
+      "name": "Slurpuff",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "236",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 120,
+      "stage": "Stage 1",
+      "evolvesFrom": "Swirlix",
+      "illustrator": "Yoshimoto Yoshimon",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_236_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/slurpuff-ascended-heroes-asc-236/"
+    },
+    {
+      "id": "asc-237",
+      "name": "Hop\u2019s Trevenant",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "237",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 140,
+      "stage": "Stage 1",
+      "evolvesFrom": "Hop\u2019s Phantump",
+      "illustrator": "Tomowaka",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_237_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/hops-trevenant-ascended-heroes-asc-237/"
+    },
+    {
+      "id": "asc-238",
+      "name": "Team Rocket\u2019s Mimikyu",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "238",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 60,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "GOSSAN",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_238_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-mimikyu-ascended-heroes-asc-238/"
+    },
+    {
+      "id": "asc-239",
+      "name": "Team Rocket\u2019s Dugtrio",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "239",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 100,
+      "stage": "Stage 1",
+      "evolvesFrom": "Team Rocket\u2019s Diglett",
+      "illustrator": "Whisker",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_239_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-dugtrio-ascended-heroes-asc-239/"
+    },
+    {
+      "id": "asc-240",
+      "name": "Hitmontop",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "240",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 100,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "osare",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_240_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/hitmontop-ascended-heroes-asc-240/"
+    },
+    {
+      "id": "asc-241",
+      "name": "Medicham",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "241",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 120,
+      "stage": "Stage 1",
+      "evolvesFrom": "Meditite",
+      "illustrator": "KEIICHIRO ITO",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_241_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/medicham-ascended-heroes-asc-241/"
+    },
+    {
+      "id": "asc-242",
+      "name": "Carbink",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "242",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 90,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "sui",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_242_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/carbink-ascended-heroes-asc-242/"
+    },
+    {
+      "id": "asc-243",
+      "name": "Mightyena",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "243",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 120,
+      "stage": "Stage 1",
+      "evolvesFrom": "Poochyena",
+      "illustrator": "Yano Keiji",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_243_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mightyena-ascended-heroes-asc-243/"
+    },
+    {
+      "id": "asc-244",
+      "name": "Cynthia\u2019s Spiritomb",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "244",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "hncl",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_244_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/cynthias-spiritomb-ascended-heroes-asc-244/"
+    },
+    {
+      "id": "asc-245",
+      "name": "Galarian Obstagoon",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "245",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 170,
+      "stage": "Stage 2",
+      "evolvesFrom": "Galarian Linoone",
+      "illustrator": "Krgc",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_245_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/galarian-obstagoon-ascended-heroes-asc-245/"
+    },
+    {
+      "id": "asc-246",
+      "name": "Mawile",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "246",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Metal"
+      ],
+      "hp": 90,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "sowsow",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_246_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mawile-ascended-heroes-asc-246/"
+    },
+    {
+      "id": "asc-247",
+      "name": "Dreepy",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "247",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic"
+      ],
+      "pokemonTypes": [
+        "Dragon"
+      ],
+      "hp": 70,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Jerky",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_247_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/dreepy-ascended-heroes-asc-247/"
+    },
+    {
+      "id": "asc-248",
+      "name": "Drakloak",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "248",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1"
+      ],
+      "pokemonTypes": [
+        "Dragon"
+      ],
+      "hp": 90,
+      "stage": "Stage 1",
+      "evolvesFrom": "Dreepy and into Dragapult or Dragapult ex Ability",
+      "illustrator": "Jerky",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_248_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/drakloak-ascended-heroes-asc-248/"
+    },
+    {
+      "id": "asc-249",
+      "name": "Larry\u2019s Staraptor",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "249",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 150,
+      "stage": "Stage 2",
+      "evolvesFrom": "Larry\u2019s Staravia",
+      "illustrator": "kantaro",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_249_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/larrys-staraptor-ascended-heroes-asc-249/"
+    },
+    {
+      "id": "asc-250",
+      "name": "Fan Rotom",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "250",
+      "rarity": "Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic Ability"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 70,
+      "stage": "Basic Ability",
+      "evolvesFrom": null,
+      "illustrator": "Yukihiro Tada",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_250_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/fan-rotom-ascended-heroes-asc-250/"
+    },
+    {
+      "id": "asc-251",
+      "name": "Sprigatito ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "251",
+      "rarity": "Ultra Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 200,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "5ban Graphics",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_251_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/sprigatito-ex-ascended-heroes-asc-251/"
+    },
+    {
+      "id": "asc-252",
+      "name": "Stunfisk ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "252",
+      "rarity": "Ultra Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 210,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "5ban Graphics",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_252_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/stunfisk-ex-ascended-heroes-asc-252/"
+    },
+    {
+      "id": "asc-253",
+      "name": "Mega Audino ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "253",
+      "rarity": "Ultra Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Colorless"
+      ],
+      "hp": 270,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "5ban Graphics",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_253_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-audino-ex-ascended-heroes-asc-253/"
+    },
+    {
+      "id": "asc-254",
+      "name": "Anthea & Concordia",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "254",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Sanosuke Sakuma",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_254_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/anthea-concordia-ascended-heroes-asc-254/"
+    },
+    {
+      "id": "asc-255",
+      "name": "Black Belt\u2019s Training",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "255",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "GOSSAN",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_255_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/black-belts-training-ascended-heroes-asc-255/"
+    },
+    {
+      "id": "asc-256",
+      "name": "Boss\u2019s Orders",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "256",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "akagi",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_256_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/bosss-orders-ascended-heroes-asc-256/"
+    },
+    {
+      "id": "asc-257",
+      "name": "Canari",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "257",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Naoki Saito",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_257_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/canari-ascended-heroes-asc-257/"
+    },
+    {
+      "id": "asc-258",
+      "name": "Cheren",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "258",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "REND",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_258_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/cheren-ascended-heroes-asc-258/"
+    },
+    {
+      "id": "asc-259",
+      "name": "Counter Gain",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "259",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Pok\u00e9mon Tool"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Toyste Beach",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_259_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/counter-gain-ascended-heroes-asc-259/"
+    },
+    {
+      "id": "asc-260",
+      "name": "Glass Trumpet",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "260",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Toyste Beach",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_260_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/glass-trumpet-ascended-heroes-asc-260/"
+    },
+    {
+      "id": "asc-261",
+      "name": "Jamming Tower",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "261",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Stadium"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "AYUMI ODASHIMA",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_261_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/jamming-tower-ascended-heroes-asc-261/"
+    },
+    {
+      "id": "asc-262",
+      "name": "N\u2019s PP Up",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "262",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Toyste Beach",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_262_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ns-pp-up-ascended-heroes-asc-262/"
+    },
+    {
+      "id": "asc-263",
+      "name": "Team Rocket\u2019s Transceiver",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "263",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "inose yukie",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_263_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-transceiver-ascended-heroes-asc-263/"
+    },
+    {
+      "id": "asc-264",
+      "name": "Ultra Ball",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "264",
+      "rarity": "Ultra Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Item"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Studio Bora Inc.",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_264_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ultra-ball-ascended-heroes-asc-264/"
+    },
+    {
+      "id": "asc-265",
+      "name": "Mega Froslass ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "265",
+      "rarity": "Mega Attack Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 310,
+      "stage": "Stage 1",
+      "evolvesFrom": "Snorunt",
+      "illustrator": "Saboteri",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_265_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-froslass-ex-ascended-heroes-asc-265/"
+    },
+    {
+      "id": "asc-266",
+      "name": "Mega Eelektross ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "266",
+      "rarity": "Mega Attack Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 350,
+      "stage": "Stage 2",
+      "evolvesFrom": "Eelektrik",
+      "illustrator": "DOM",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_266_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-eelektross-ex-ascended-heroes-asc-266/"
+    },
+    {
+      "id": "asc-267",
+      "name": "Mega Diancie ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "267",
+      "rarity": "Mega Attack Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 270,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "DOM",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_267_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-diancie-ex-ascended-heroes-asc-267/"
+    },
+    {
+      "id": "asc-268",
+      "name": "Mega Hawlucha ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "268",
+      "rarity": "Mega Attack Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 250,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Taiga Kasai",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_268_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-hawlucha-ex-ascended-heroes-asc-268/"
+    },
+    {
+      "id": "asc-269",
+      "name": "Mega Gengar ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "269",
+      "rarity": "Mega Attack Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 350,
+      "stage": "Stage 2",
+      "evolvesFrom": "Haunter",
+      "illustrator": "Taiga Kasai",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_269_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-gengar-ex-ascended-heroes-asc-269/"
+    },
+    {
+      "id": "asc-270",
+      "name": "Mega Scrafty ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "270",
+      "rarity": "Mega Attack Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 330,
+      "stage": "Stage 1",
+      "evolvesFrom": "Scraggy",
+      "illustrator": "Taiga Kasai",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_270_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-scrafty-ex-ascended-heroes-asc-270/"
+    },
+    {
+      "id": "asc-271",
+      "name": "Mega Dragonite ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "271",
+      "rarity": "Mega Attack Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Dragon"
+      ],
+      "hp": 370,
+      "stage": "Stage 2",
+      "evolvesFrom": "Dragonair",
+      "illustrator": "DOM",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_271_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-dragonite-ex-ascended-heroes-asc-271/"
+    },
+    {
+      "id": "asc-272",
+      "name": "Mega Meganium ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "272",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Grass"
+      ],
+      "hp": 360,
+      "stage": "Stage 2",
+      "evolvesFrom": "Bayleef",
+      "illustrator": "Tika Matsuno",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_272_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-meganium-ex-ascended-heroes-asc-272/"
+    },
+    {
+      "id": "asc-273",
+      "name": "Mega Emboar ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "273",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 380,
+      "stage": "Stage 2",
+      "evolvesFrom": "Pignite",
+      "illustrator": "nagimiso",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_273_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-emboar-ex-ascended-heroes-asc-273/"
+    },
+    {
+      "id": "asc-274",
+      "name": "Mega Feraligatr ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "274",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 370,
+      "stage": "Stage 2",
+      "evolvesFrom": "Croconaw",
+      "illustrator": "Souichirou Gunjima",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_274_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-feraligatr-ex-ascended-heroes-asc-274/"
+    },
+    {
+      "id": "asc-275",
+      "name": "Mega Froslass ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "275",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Water"
+      ],
+      "hp": 310,
+      "stage": "Stage 1",
+      "evolvesFrom": "Snorunt",
+      "illustrator": "Teeziro",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_275_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-froslass-ex-ascended-heroes-asc-275/"
+    },
+    {
+      "id": "asc-276",
+      "name": "Pikachu ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "276",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 200,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "booota",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_276_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/pikachu-ex-ascended-heroes-asc-276/"
+    },
+    {
+      "id": "asc-277",
+      "name": "Pikachu ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "277",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 200,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "James Turner",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_277_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/pikachu-ex-ascended-heroes-asc-277/"
+    },
+    {
+      "id": "asc-278",
+      "name": "Mega Eelektross ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "278",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 350,
+      "stage": "Stage 2",
+      "evolvesFrom": "Eelektrik",
+      "illustrator": "akagi",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_278_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-eelektross-ex-ascended-heroes-asc-278/"
+    },
+    {
+      "id": "asc-279",
+      "name": "Iono\u2019s Bellibolt ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "279",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Lightning"
+      ],
+      "hp": 280,
+      "stage": "Stage 1",
+      "evolvesFrom": "Iono\u2019s Tadbulb",
+      "illustrator": "Akira Komayama",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_279_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ionos-bellibolt-ex-ascended-heroes-asc-279/"
+    },
+    {
+      "id": "asc-280",
+      "name": "Lillie\u2019s Clefairy ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "280",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 190,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Naoki Saito",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_280_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/lillies-clefairy-ex-ascended-heroes-asc-280/"
+    },
+    {
+      "id": "asc-281",
+      "name": "Team Rocket\u2019s Mewtwo ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "281",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 280,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Mitsuhiro Arita",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_281_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/team-rockets-mewtwo-ex-ascended-heroes-asc-281/"
+    },
+    {
+      "id": "asc-282",
+      "name": "Mega Diancie ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "282",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Psychic"
+      ],
+      "hp": 270,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "Narano",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_282_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-diancie-ex-ascended-heroes-asc-282/"
+    },
+    {
+      "id": "asc-283",
+      "name": "Mega Hawlucha ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "283",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Fighting"
+      ],
+      "hp": 250,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "AKIRA EGAWA",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_283_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-hawlucha-ex-ascended-heroes-asc-283/"
+    },
+    {
+      "id": "asc-284",
+      "name": "Mega Gengar ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "284",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 350,
+      "stage": "Stage 2",
+      "evolvesFrom": "Haunter",
+      "illustrator": "danciao",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_284_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-gengar-ex-ascended-heroes-asc-284/"
+    },
+    {
+      "id": "asc-285",
+      "name": "Mega Scrafty ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "285",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 330,
+      "stage": "Stage 1",
+      "evolvesFrom": "Scraggy",
+      "illustrator": "nagimiso",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_285_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-scrafty-ex-ascended-heroes-asc-285/"
+    },
+    {
+      "id": "asc-286",
+      "name": "N\u2019s Zoroark ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "286",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 1",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 280,
+      "stage": "Stage 1",
+      "evolvesFrom": "N\u2019s Zorua",
+      "illustrator": "Raita Kazama",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_286_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/ns-zoroark-ex-ascended-heroes-asc-286/"
+    },
+    {
+      "id": "asc-287",
+      "name": "Marnie\u2019s Grimmsnarl ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "287",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 320,
+      "stage": "Stage 2",
+      "evolvesFrom": "Marnie\u2019s Morgrem",
+      "illustrator": "Ligton",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_287_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/marnies-grimmsnarl-ex-ascended-heroes-asc-287/"
+    },
+    {
+      "id": "asc-288",
+      "name": "Fezandipiti ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "288",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Basic",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Darkness"
+      ],
+      "hp": 210,
+      "stage": "Basic",
+      "evolvesFrom": null,
+      "illustrator": "SIE NANAHARA",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_288_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/fezandipiti-ex-ascended-heroes-asc-288/"
+    },
+    {
+      "id": "asc-289",
+      "name": "Steven\u2019s Metagross ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "289",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Metal"
+      ],
+      "hp": 340,
+      "stage": "Stage 2",
+      "evolvesFrom": "Steven\u2019s Metang",
+      "illustrator": "chibi",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_289_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/stevens-metagross-ex-ascended-heroes-asc-289/"
+    },
+    {
+      "id": "asc-290",
+      "name": "Mega Dragonite ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "290",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Dragon"
+      ],
+      "hp": 370,
+      "stage": "Stage 2",
+      "evolvesFrom": "Dragonair",
+      "illustrator": "DOM",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_290_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-dragonite-ex-ascended-heroes-asc-290/"
+    },
+    {
+      "id": "asc-291",
+      "name": "Canari",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "291",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "kantaro",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_291_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/canari-ascended-heroes-asc-291/"
+    },
+    {
+      "id": "asc-292",
+      "name": "Iris\u2019s Fighting Spirit",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "292",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "Kuroimori",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_292_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/iriss-fighting-spirit-ascended-heroes-asc-292/"
+    },
+    {
+      "id": "asc-293",
+      "name": "Surfer",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "293",
+      "rarity": "Special Illustration Rare",
+      "supertype": "Trainer",
+      "subtypes": [
+        "Supporter"
+      ],
+      "pokemonTypes": [],
+      "hp": null,
+      "stage": null,
+      "evolvesFrom": null,
+      "illustrator": "OKUBO",
+      "regulationMark": "H",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_293_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/surfer-ascended-heroes-asc-293/"
+    },
+    {
+      "id": "asc-294",
+      "name": "Mega Charizard Y ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "294",
+      "rarity": "Mega Hyper Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Fire"
+      ],
+      "hp": 360,
+      "stage": "Stage 2",
+      "evolvesFrom": "Charmeleon",
+      "illustrator": "aky CG Works",
+      "regulationMark": "J",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_294_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-charizard-y-ex-ascended-heroes-asc-294/"
+    },
+    {
+      "id": "asc-295",
+      "name": "Mega Dragonite ex",
+      "setCode": "ASC",
+      "setName": "Ascended Heroes",
+      "number": "295",
+      "rarity": "Mega Hyper Rare",
+      "supertype": "Pokemon",
+      "subtypes": [
+        "Stage 2",
+        "ex"
+      ],
+      "pokemonTypes": [
+        "Dragon"
+      ],
+      "hp": 370,
+      "stage": "Stage 2",
+      "evolvesFrom": "Dragonair",
+      "illustrator": "aky CG Works",
+      "regulationMark": "I",
+      "imageUrl": "https://pkmncards.com/wp-content/uploads/me2-5_en_295_std.png",
+      "localImagePath": null,
+      "sourceUrl": "https://pkmncards.com/card/mega-dragonite-ex-ascended-heroes-asc-295/"
+    }
+  ]
+}

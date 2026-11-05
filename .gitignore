@@ -1,0 +1,23 @@
+# Dependencies and build output
+node_modules
+dist
+*.tsbuildinfo
+
+# Emitted by `tsc -b` from vite.config.ts
+/vite.config.js
+/vite.config.d.ts
+
+# Environment files
+.env*
+
+# Card images downloaded by the scraper (copyrighted; never commit)
+public/data/ascended-heroes/images/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store

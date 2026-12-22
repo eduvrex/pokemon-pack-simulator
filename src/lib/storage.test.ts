@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import type { CollectionState, OpenedPack, PokemonCard } from "../types";
+import type { CollectionEntry, CollectionState, OpenedPack, PokemonCard } from "../types";
 import {
   clearCollectionState,
   loadCollectionState,
@@ -22,7 +22,7 @@ const card: PokemonCard = {
   pokemonTypes: ["Grass"]
 };
 
-const validEntry = {
+const validEntry: CollectionEntry = {
   key: "asc-001:normal",
   cardId: "asc-001",
   finish: "normal",

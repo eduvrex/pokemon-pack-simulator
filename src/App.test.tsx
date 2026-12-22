@@ -166,3 +166,56 @@ describe("keyboard", () => {
     expect(overlay()).toBeNull();
   });
 });
+
+describe("accessibility", () => {
+  it("gives every card image its name, rarity and number", async () => {
+    await renderApp();
+    revealWholePack();
+
+    const images = screen.getAllByRole("img");
+    expect(images.length).toBeGreaterThan(0);
+    for (const image of images) {
+      expect((image as HTMLImageElement).alt).toMatch(/^.+, .+, ASC \d{3}$/);
+    }
+  });
+
+  it("announces the finished pack in a live region", async () => {
+    await renderApp();
+    revealWholePack();
+
+    const status = within(stage()).getByRole("status");
+    expect(status.textContent).toMatch(/^Pack 1 opened\. Best hit: .+, .+, .+\.$/);
+  });
+
+  it("labels the search box and the rarity filter", async () => {
+    await renderApp();
+
+    expect(screen.getByRole("searchbox", { name: "Search your collection" })).toBeTruthy();
+    expect(screen.getByRole("combobox", { name: "Filter by rarity" })).toBeTruthy();
+  });
+
+  it("marks the selected product as pressed", async () => {
+    await renderApp();
+
+    expect(screen.getByRole("button", { name: /Elite Trainer Box/ }).getAttribute("aria-pressed")).toBe(
+      "true"
+    );
+    expect(screen.getByRole("button", { name: /Single Pack/ }).getAttribute("aria-pressed")).toBe(
+      "false"
+    );
+  });
+
+  it("moves focus into the reveal and into the card lightbox", async () => {
+    await renderApp();
+    beginAndRipOnePack();
+
+    expect(screen.getByRole("dialog", { name: "Pack reveal" })).toBeTruthy();
+    expect(document.activeElement?.textContent).toBe("Next card");
+
+    fireEvent.click(screen.getByRole("button", { name: "Reveal all" }));
+    fireEvent.click(document.querySelector(".pull-tile") as HTMLElement);
+
+    expect(screen.getByRole("dialog")).toBeTruthy();
+    expect(document.activeElement).toBe(screen.getByRole("button", { name: "Close" }));
+  });
+});

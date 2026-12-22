@@ -492,6 +492,14 @@ export default function App() {
     revealNext();
   };
 
+  // Announced by the live region in the stage: the digest of a finished pack, or the product summary.
+  const liveMessage =
+    stage === "complete" && currentPack && currentPackSummary
+      ? `Pack ${currentPack.packNumber} opened. Best hit: ${currentPackSummary.bestHit.card.name}, ${currentPackSummary.bestHit.card.rarity}, ${formatFinish(currentPackSummary.bestHit.finish)}.`
+      : stage === "product-summary" && productSummary
+        ? `${selectedProduct.name} complete: ${productSummary.totalPacks} packs, ${productSummary.totalCards} cards, ${productSummary.newUniqueCount} new unique.`
+        : "";
+
   const sortedCurrentPack = currentPack
     ? [...currentPack.cards].sort(compareOpenedCards)
     : [];
@@ -533,6 +541,7 @@ export default function App() {
                 key={product.id}
                 type="button"
                 className={`product-card ${selectedProduct.id === product.id ? "active" : ""}`}
+                aria-pressed={selectedProduct.id === product.id}
                 onClick={() => setSelectedProduct(product)}
               >
                 <div className="product-icon">{product.packCount}</div>
@@ -563,6 +572,9 @@ export default function App() {
         </aside>
 
         <section className="stage">
+          <p className="sr-only" role="status" aria-live="polite">
+            {liveMessage}
+          </p>
           {stage === "sealed" ? (
             <div className="stage-inner">
               <div className="floating-pack">
@@ -760,12 +772,14 @@ export default function App() {
           <input
             type="search"
             className="search"
+            aria-label="Search your collection"
             placeholder="Search by name or rarity…"
             value={inventoryQuery}
             onChange={(e) => setInventoryQuery(e.target.value)}
           />
           <select
             className="search"
+            aria-label="Filter by rarity"
             value={rarityFilter}
             onChange={(e) => setRarityFilter(e.target.value)}
           >
@@ -820,7 +834,9 @@ export default function App() {
           onPointerDown={() => {
             swipeAdvancedRef.current = false;
           }}
-          role="presentation"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Pack reveal"
         >
           <div className="overlay-top">
             <div className="overlay-meta">
@@ -889,6 +905,7 @@ export default function App() {
             <div className="overlay-actions">
               <button
                 className={`btn btn-primary tier-${currentRevealTier}`}
+                autoFocus
                 onClick={(e) => {
                   e.stopPropagation();
                   revealNext();
@@ -913,7 +930,13 @@ export default function App() {
       ) : null}
 
       {viewingCard ? (
-        <div className="card-lightbox" onClick={() => setViewingCard(null)} role="presentation">
+        <div
+          className="card-lightbox"
+          onClick={() => setViewingCard(null)}
+          role="dialog"
+          aria-modal="true"
+          aria-label={viewingCard.name}
+        >
           <button
             className="lightbox-close"
             onClick={(e) => {
@@ -922,6 +945,7 @@ export default function App() {
             }}
             type="button"
             aria-label="Close"
+            autoFocus
           >
             ×
           </button>
@@ -937,7 +961,11 @@ export default function App() {
         </div>
       ) : null}
 
-      {toast ? <div className="toast">{toast}</div> : null}
+      {toast ? (
+        <div className="toast" role="status">
+          {toast}
+        </div>
+      ) : null}
     </div>
   );
 }

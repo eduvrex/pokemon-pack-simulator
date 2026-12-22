@@ -9,7 +9,7 @@ import type {
   ReverseHoloPattern
 } from "../types";
 
-const hitWeights: Array<{ rarity: CardRarity; weight: number }> = [
+export const hitWeights: Array<{ rarity: CardRarity; weight: number }> = [
   { rarity: "Rare", weight: 0.5908 },
   { rarity: "Double Rare", weight: 0.2 },
   { rarity: "Illustration Rare", weight: 1 / 9 },
@@ -168,7 +168,7 @@ function isTeamRocketsCard(card: PokemonCard) {
   return plainName(card).startsWith("Team Rocket's ");
 }
 
-function isHoloRare(card: PokemonCard) {
+export function isHoloRare(card: PokemonCard) {
   return card.rarity === "Rare" && holoRareNames.has(plainName(card));
 }
 
@@ -319,12 +319,14 @@ export function normalizeDataset(dataset: CardDataset): CardDataset {
   };
 }
 
+// Pass a seed in [0, 1) to make the pulls reproducible; omit it for a random pack.
 export function generatePack(
   dataset: CardDataset,
   packNumber: number,
-  productId: ProductId
+  productId: ProductId,
+  seed: number = Math.random()
 ): OpenedPack {
-  const random = createRng();
+  const random = createRng(seed);
   const pools = buildPools(dataset.cards);
   const usedIds = new Set<string>();
   const commonPokemon = pools.Common.filter((card) => card.supertype === "Pokemon");

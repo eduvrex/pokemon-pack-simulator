@@ -347,7 +347,6 @@ export function generatePack(
     random,
     usedIds
   );
-  const uncommons = [...uncommonLead, ...uncommonUtilitySlot];
   const reverseOne = sampleUniqueCards(reversePokemonPool, dataset.cards, 1, random, usedIds)[0];
   const reverseTwoPool =
     random() > 0.72 && reverseSupportPool.length > 0 ? reverseSupportPool : reversePokemonPool;

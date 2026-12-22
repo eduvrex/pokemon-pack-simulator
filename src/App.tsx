@@ -49,15 +49,6 @@ const finishRank = new Map([
   ["normal", 0]
 ]);
 
-function formatTimestamp(value: string) {
-  return new Intl.DateTimeFormat("en-US", {
-    month: "short",
-    day: "numeric",
-    hour: "numeric",
-    minute: "2-digit"
-  }).format(new Date(value));
-}
-
 function buildSession(product: ProductDefinition): ProductSession {
   return {
     id: `session-${Date.now()}`,
@@ -67,16 +58,6 @@ function buildSession(product: ProductDefinition): ProductSession {
     openedPacks: [],
     createdAt: new Date().toISOString()
   };
-}
-
-function cardMetaLine(card: PokemonCard) {
-  if (card.supertype === "Pokemon") {
-    return [card.stage, card.hp ? `${card.hp} HP` : "", card.pokemonTypes.join(" / ")]
-      .filter(Boolean)
-      .join(" · ");
-  }
-
-  return [card.supertype, ...card.subtypes].filter(Boolean).join(" · ");
 }
 
 function formatFinish(value: string) {
@@ -274,37 +255,6 @@ export default function App() {
       });
   }, [collection.entries, dataset.cards, inventoryQuery, rarityFilter]);
 
-  const sessionHighlights = useMemo(() => {
-    if (!session) {
-      return [];
-    }
-
-    return session.openedPacks
-      .flatMap((pack) =>
-        pack.cards.map((opened) => ({
-          opened,
-          packNumber: pack.packNumber
-        }))
-      )
-      .sort((left, right) => compareOpenedCards(left.opened, right.opened))
-      .slice(0, 4);
-  }, [session]);
-
-  const packBriefs = useMemo(() => {
-    if (!session) {
-      return [];
-    }
-
-    return [...session.openedPacks]
-      .slice()
-      .sort((left, right) => right.packNumber - left.packNumber)
-      .slice(0, 6)
-      .map((pack) => ({
-        pack,
-        summary: summarizePack(pack)
-      }));
-  }, [session]);
-
   const currentPackSummary = currentPack ? summarizePack(currentPack) : null;
 
   const productSummary = useMemo(() => {
@@ -399,7 +349,7 @@ export default function App() {
     setStage("pack-ready");
   };
 
-  const openNextPack = () => {
+  const openNextPack = useCallback(() => {
     const activeSession = session ?? buildSession(selectedProduct);
     const packNumber = activeSession.openedPacks.length + 1;
     const openedPack = generatePack(dataset, packNumber, activeSession.productId);
@@ -408,7 +358,7 @@ export default function App() {
     setCurrentPack(openedPack);
     setRevealedIndex(0);
     setStage("revealing");
-  };
+  }, [dataset, selectedProduct, session]);
 
   const autoRipProduct = () => {
     autoRipRef.current = true;
@@ -479,7 +429,7 @@ export default function App() {
     };
     window.addEventListener("keydown", handler);
     return () => window.removeEventListener("keydown", handler);
-  }, [stage, session, revealNext, revealAll, viewingCard]);
+  }, [stage, session, revealNext, revealAll, openNextPack, viewingCard]);
 
   const handlePointerDown = (event: PointerEvent<HTMLDivElement>) => {
     setDragStart(event.clientX);
@@ -505,10 +455,6 @@ export default function App() {
   const sortedCurrentPack = currentPack
     ? [...currentPack.cards].sort(compareOpenedCards)
     : [];
-
-  // suppress unused warnings for legacy memos
-  void sessionHighlights;
-  void packBriefs;
 
   return (
     <div className="pkmn-app">

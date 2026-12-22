@@ -49,6 +49,13 @@ body::before {
 
 button { font: inherit; cursor: pointer; }
 img { display: block; max-width: 100%; }
+
+/* Keyboard focus: a visible ring on every control, shown only when keyboard-focused. */
+:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+
 kbd {
   display: inline-block;
   padding: 1px 6px;
@@ -649,7 +656,6 @@ kbd {
   border: 2px solid var(--ink);
   border-radius: 14px;
   padding: 0.6rem 0.9rem;
-  outline: none;
   box-shadow: 0 3px 0 var(--ink);
   flex: 1 1 200px;
   min-width: 0;
@@ -1297,4 +1303,25 @@ kbd {
     animation: none !important;
     transition: none !important;
   }
+
+  /* Holo glare, card shimmer, chase rays and sparkles are decoration only. */
+  .holo-sheen,
+  .card-shimmer,
+  .chase-rays,
+  .chase-sparkles {
+    display: none;
+  }
+}
+
+/* Visually hidden, but still read by screen readers. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }

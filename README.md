@@ -50,7 +50,7 @@ The Pokémon Company does not publish official pull rates, so these weights are 
 
 **Other rules.**
 - A card never appears twice in the same pack. Every slot shares a used-ID set and falls back to a wider pool if its own runs dry.
-- Each pack gets its own Park–Miller (Lehmer) generator seeded from `Math.random()`. That's fine for a game, but it isn't cryptographically random.
+- Each pack gets its own Park–Miller (Lehmer) generator. It is seeded from `Math.random()`, or from the optional `seed` argument of `generatePack`, which makes a pack reproducible. That's fine for a game, but it isn't cryptographically random.
 
 **Known simplification.** The reverse slots draw from every eligible card regardless of rarity, so Illustration Rares (and full-art Trainers) can also show up there. Overall, a simulated pack contains an Illustration Rare about 39% of the time and an Ultra Rare about 11% of the time, well above what the hit-slot table alone suggests. Limiting the reverse pools to Common/Uncommon/Rare would bring the totals in line with the hit-slot table.
 
@@ -59,20 +59,35 @@ The Pokémon Company does not publish official pull rates, so these weights are 
 - **React 18** + **TypeScript 5** (strict mode)
 - **Vite 5** for dev server and build
 - Plain CSS (no UI framework)
+- **Vitest** with **Testing Library** for tests, **ESLint** with typescript-eslint for linting
 - **Python 3** + **Beautiful Soup 4** for the card-data scraper
 
 There are no runtime dependencies besides `react` and `react-dom`.
 
 ## Getting started
 
-Requires Node.js 18+.
+Requires Node.js 18.18 or newer (CI runs on Node 20).
 
 ```bash
 npm ci          # install exact dependency versions from package-lock.json
 npm run dev     # start the dev server (http://localhost:4173)
 npm run build   # type-check and build to dist/
 npm run preview # serve the production build locally
+npm test        # run the test suite once (Vitest)
+npm run lint    # ESLint; any warning fails the run
 ```
+
+## Testing and linting
+
+Tests live next to the code they cover:
+
+- [`src/lib/packSimulator.test.ts`](src/lib/packSimulator.test.ts) checks that every product yields its packs and cards, that each slot draws only the rarities it should, that a seed reproduces the same pulls, that curly and straight apostrophes match the holo-rare list and the Team Rocket rule, and that hit-slot rarities over 20,000 seeded packs stay near the configured weights.
+- [`src/lib/storage.test.ts`](src/lib/storage.test.ts) checks loading and saving with missing, malformed or unavailable `localStorage`.
+- [`src/App.test.tsx`](src/App.test.tsx) renders the app with Testing Library and covers vault search and filters, the reveal, keyboard controls and accessible names.
+
+Lint uses the ESLint flat config in [`eslint.config.js`](eslint.config.js), with typescript-eslint and the React Hooks rules.
+
+GitHub Actions ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs `npm ci`, `npm run lint`, `npm test` and `npm run build` on Node 20, for pushes to `main` and for pull requests.
 
 ## Card data and images
 
@@ -96,7 +111,9 @@ The scraper ([`scripts/scrape_ascended_heroes.py`](scripts/scrape_ascended_heroe
 
 ```
 .
+├── .github/workflows/ci.yml                # lint, test and build on Node 20
 ├── docs/screenshot.png
+├── eslint.config.js                        # ESLint flat config
 ├── index.html
 ├── public/data/ascended-heroes/cards.json  # card metadata (no images)
 ├── scripts/
@@ -104,13 +121,16 @@ The scraper ([`scripts/scrape_ascended_heroes.py`](scripts/scrape_ascended_heroe
 │   └── scrape_ascended_heroes.py           # metadata/image scraper
 ├── src/
 │   ├── App.tsx                             # product picker, reveal flow, summaries, vault
+│   ├── App.test.tsx                        # UI tests (jsdom + Testing Library)
 │   ├── components/CardImage.tsx            # card image with placeholder fallback
 │   ├── data/
 │   │   ├── ascendedHeroesSeed.ts           # bundled fallback dataset
 │   │   └── products.ts                     # sealed products and pack counts
 │   ├── lib/
 │   │   ├── packSimulator.ts                # pack generation / pull-rate model
-│   │   └── storage.ts                      # localStorage persistence
+│   │   ├── packSimulator.test.ts           # pull-rate and slot tests
+│   │   ├── storage.ts                      # localStorage persistence
+│   │   └── storage.test.ts                 # storage tests
 │   ├── main.tsx
 │   ├── styles.css
 │   └── types.ts

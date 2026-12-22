@@ -128,6 +128,13 @@ describe("reveal", () => {
 
     expect(revealCounter()).toBe("2 / 10");
   });
+
+  it("the card image is not draggable, or the browser would cancel a mouse swipe", async () => {
+    await renderApp();
+    beginAndRipOnePack();
+    const image = document.querySelector(".overlay-card-shell img");
+    expect(image?.getAttribute("draggable")).toBe("false");
+  });
 });
 
 describe("keyboard", () => {

@@ -14,7 +14,8 @@ export function CardImage({ card, fallback = "blank" }: CardImageProps) {
   if (src && src !== failedSrc) {
     // Name, rarity and collector number, so the image says which card it is on its own.
     const alt = `${card.name}, ${card.rarity}, ${card.setCode} ${card.number}`;
-    return <img src={src} alt={alt} loading="lazy" onError={() => setFailedSrc(src)} />;
+    // Not draggable: a native image drag cancels the pointer events the reveal swipe relies on.
+    return <img src={src} alt={alt} loading="lazy" draggable={false} onError={() => setFailedSrc(src)} />;
   }
 
   if (fallback === "label") {

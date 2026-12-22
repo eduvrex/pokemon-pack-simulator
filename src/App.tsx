@@ -1,4 +1,12 @@
-import { useCallback, useEffect, useMemo, useRef, useState, type PointerEvent } from "react";
+import {
+  useCallback,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type KeyboardEvent as ReactKeyboardEvent,
+  type PointerEvent
+} from "react";
 import { CardImage } from "./components/CardImage";
 import { ascendedHeroesSeed } from "./data/ascendedHeroesSeed";
 import { products } from "./data/products";
@@ -65,6 +73,16 @@ function formatFinish(value: string) {
     .split("-")
     .map((part) => (part === "r" ? "R" : part.charAt(0).toUpperCase() + part.slice(1)))
     .join(" ");
+}
+
+/** Lets a focusable card react to Enter or Space the way a button does. */
+function activateOnKey(activate: () => void) {
+  return (event: ReactKeyboardEvent<HTMLElement>) => {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      activate();
+    }
+  };
 }
 
 function openedCardScore(opened: OpenedCard) {
@@ -151,6 +169,8 @@ export default function App() {
   const [viewingCard, setViewingCard] = useState<PokemonCard | null>(null);
   const autoRipRef = useRef(false);
   const sessionStartKeysRef = useRef<Set<string>>(new Set());
+  // Set when a swipe revealed a card, so the click that follows the release is ignored.
+  const swipeAdvancedRef = useRef(false);
 
   useEffect(() => {
     const controller = new AbortController();
@@ -402,13 +422,22 @@ export default function App() {
 
   useEffect(() => {
     const handler = (event: KeyboardEvent) => {
-      const target = event.target as HTMLElement | null;
+      const target = event.target instanceof Element ? event.target : null;
       if (target && (target.tagName === "INPUT" || target.tagName === "TEXTAREA" || target.tagName === "SELECT")) {
         return;
       }
       if (event.key === "Escape" && viewingCard) {
         event.preventDefault();
         setViewingCard(null);
+        return;
+      }
+      // The card lightbox is modal, so pack shortcuts wait until it closes.
+      if (viewingCard) {
+        return;
+      }
+      // Enter and Space on a focused button or card belong to that control.
+      const onControl = target?.closest('button, a[href], [role="button"]') != null;
+      if ((event.key === " " || event.key === "Enter") && onControl) {
         return;
       }
       if (event.key === " " || event.key === "Enter" || event.key === "ArrowRight") {
@@ -446,10 +475,21 @@ export default function App() {
 
   const handlePointerUp = () => {
     if (Math.abs(dragOffset) > 90) {
+      swipeAdvancedRef.current = true;
       revealNext();
     }
     setDragStart(null);
     setDragOffset(0);
+  };
+
+  // A click on the reveal (not on its buttons) advances the card, unless the click
+  // is just the tail of a swipe that already advanced it.
+  const handleRevealClick = () => {
+    if (swipeAdvancedRef.current) {
+      swipeAdvancedRef.current = false;
+      return;
+    }
+    revealNext();
   };
 
   const sortedCurrentPack = currentPack
@@ -600,6 +640,7 @@ export default function App() {
                     key={`${opened.card.id}-${opened.slotLabel}-${opened.finish}`}
                     className={`pull-tile tone-${hitTone(opened)}`}
                     onClick={() => setViewingCard(opened.card)}
+                    onKeyDown={activateOnKey(() => setViewingCard(opened.card))}
                     role="button"
                     tabIndex={0}
                   >
@@ -659,6 +700,7 @@ export default function App() {
                       key={`${opened.card.id}-${idx}-${opened.finish}`}
                       className={`ps-best-card tone-${hitTone(opened)}`}
                       onClick={() => setViewingCard(opened.card)}
+                      onKeyDown={activateOnKey(() => setViewingCard(opened.card))}
                       role="button"
                       tabIndex={0}
                     >
@@ -755,6 +797,7 @@ export default function App() {
                 className={`vault-card finish-${entry.finish}`}
                 title={`${card.name} · ${card.rarity} · ${formatFinish(entry.finish)}`}
                 onClick={() => setViewingCard(card)}
+                onKeyDown={activateOnKey(() => setViewingCard(card))}
                 role="button"
                 tabIndex={0}
               >
@@ -773,7 +816,10 @@ export default function App() {
       {stage === "revealing" && currentPack && currentCard ? (
         <div
           className={`reveal-overlay tier-${currentRevealTier}`}
-          onClick={revealNext}
+          onClick={handleRevealClick}
+          onPointerDown={() => {
+            swipeAdvancedRef.current = false;
+          }}
           role="presentation"
         >
           <div className="overlay-top">
@@ -798,7 +844,7 @@ export default function App() {
             onPointerLeave={handlePointerUp}
             onClick={(e) => {
               e.stopPropagation();
-              revealNext();
+              handleRevealClick();
             }}
           >
             {(() => {

@@ -49,6 +49,9 @@ const reversePatternOverrides: Partial<Record<string, ReverseHoloPattern>> = {
 
 type PoolMap = Record<CardRarity, PokemonCard[]>;
 
+// Reverse-holo slots only draw these rarities, so chase rarities come from the hit slot alone.
+const reverseRarities: CardRarity[] = ["Common", "Uncommon", "Rare"];
+
 function createRng(seed = Math.random()) {
   let value = Math.floor(seed * 2147483647);
   if (value <= 0) {
@@ -332,10 +335,11 @@ export function generatePack(
   const commonPokemon = pools.Common.filter((card) => card.supertype === "Pokemon");
   const uncommonPokemon = pools.Uncommon.filter((card) => card.supertype === "Pokemon");
   const uncommonUtility = pools.Uncommon.filter((card) => card.supertype !== "Pokemon");
-  const reversePokemonPool = dataset.cards.filter(
+  const reverseCards = dataset.cards.filter((card) => reverseRarities.includes(card.rarity));
+  const reversePokemonPool = reverseCards.filter(
     (card) => card.supertype === "Pokemon" && reverseFinishOptions(card).length > 0
   );
-  const reverseSupportPool = dataset.cards.filter(
+  const reverseSupportPool = reverseCards.filter(
     (card) => card.supertype !== "Pokemon" && reverseFinishOptions(card).length > 0
   );
   const commons = sampleUniqueCards(commonPokemon, pools.Common, 4, random, usedIds);
@@ -347,10 +351,10 @@ export function generatePack(
     random,
     usedIds
   );
-  const reverseOne = sampleUniqueCards(reversePokemonPool, dataset.cards, 1, random, usedIds)[0];
+  const reverseOne = sampleUniqueCards(reversePokemonPool, reverseCards, 1, random, usedIds)[0];
   const reverseTwoPool =
     random() > 0.72 && reverseSupportPool.length > 0 ? reverseSupportPool : reversePokemonPool;
-  const reverseTwo = sampleUniqueCards(reverseTwoPool, dataset.cards, 1, random, usedIds)[0];
+  const reverseTwo = sampleUniqueCards(reverseTwoPool, reverseCards, 1, random, usedIds)[0];
   const hitRarity = weightedRarity(random);
   const hit = pickFromRarity(pools, dataset.cards, hitRarity, random, usedIds);
 

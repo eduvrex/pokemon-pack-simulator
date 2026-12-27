@@ -147,9 +147,17 @@ describe("slot rules", () => {
     expect(checked).toBeGreaterThan(0);
   });
 
-  // README "Known simplification": reverse slots draw from every rarity, so this
-  // rule is intentionally not asserted yet. Changing it changes pull rates.
-  it.todo("restricts reverse-holo slots to Common, Uncommon and Rare (see README)");
+  it("draws the reverse-holo slots only from Common, Uncommon and Rare cards", () => {
+    const allowed: CardRarity[] = ["Common", "Uncommon", "Rare"];
+    let checked = 0;
+    for (const pack of openPacks(20_000, "elite-trainer-box", 71)) {
+      for (const opened of pack.cards.slice(7, 9)) {
+        expect(allowed).toContain(opened.card.rarity);
+        checked += 1;
+      }
+    }
+    expect(checked).toBe(40_000);
+  });
 });
 
 describe("seeded generation", () => {
@@ -201,6 +209,37 @@ describe("rarity rates", () => {
       expect(Math.abs(observed - expected), rarity).toBeLessThanOrEqual(tolerance);
     }
   }, 60_000);
+
+  it("matches the hit-slot table for how often a pack contains each chase rarity over 100,000 packs", () => {
+    // Only the hit slot can produce these rarities, so the share of packs that
+    // contain one should equal the hit-slot weight. Rare is left out: reverse
+    // slots can also hold a Rare, so its pack-level share is higher by design.
+    const sampleSize = 100_000;
+    const totalWeight = hitWeights.reduce((sum, item) => sum + item.weight, 0);
+    const nextSeed = seedStream(303);
+    const packsContaining = new Map<CardRarity, number>();
+
+    for (let packNumber = 1; packNumber <= sampleSize; packNumber += 1) {
+      const pack = generatePack(dataset, packNumber, "single-pack", nextSeed());
+      const rarities = new Set(pack.cards.map((opened) => opened.card.rarity));
+      for (const rarity of rarities) {
+        packsContaining.set(rarity, (packsContaining.get(rarity) ?? 0) + 1);
+      }
+    }
+
+    for (const { rarity, weight } of hitWeights) {
+      if (rarity === "Rare") {
+        continue;
+      }
+      const expected = weight / totalWeight;
+      const observed = (packsContaining.get(rarity) ?? 0) / sampleSize;
+      const standardError = Math.sqrt((expected * (1 - expected)) / sampleSize);
+      // Four standard errors plus a 0.1-point floor for the very rare tiers.
+      const tolerance = 4 * standardError + 0.001;
+
+      expect(Math.abs(observed - expected), rarity).toBeLessThanOrEqual(tolerance);
+    }
+  }, 120_000);
 });
 
 describe("typographic apostrophes", () => {
